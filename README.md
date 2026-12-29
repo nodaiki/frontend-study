@@ -8,6 +8,8 @@
 必要なのは [Docker Desktop](https://www.docker.com/products/docker-desktop/) だけです。
 
 ```bash
+git clone https://github.com/nodaiki/frontend-study.git
+cd frontend-study
 docker compose up --build
 ```
 
