@@ -6,7 +6,7 @@
 // ===================================================
 
 // ① あなたの名前
-export const myName = 'ああ'
+export const myName = ''
 
 // ② 好きな絵文字（例：🐱 🍣 🎸）
-export const myEmoji = '🍣'
+export const myEmoji = ''

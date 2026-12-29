@@ -147,7 +147,7 @@ export default function Home() {
       <section className="section">
         <div className="section__head">
           <h2>🗺️ 学習ロードマップ</h2>
-          <p>上から順番に進むのがおすすめ。合計およそ 90 分です。</p>
+          <p>上から順番に進むのがおすすめ。合計およそ 80 分です。</p>
         </div>
         <div className="roadmap">
           {ROADMAP.map((item) => (
